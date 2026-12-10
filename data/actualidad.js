@@ -1,0 +1,83 @@
+const ACTUALIDAD = [
+  {
+    date: '2026-12-10',
+    tag: 'Bulo',
+    cls: 'bulo',
+    t: '«Pucherazo» en el voto del extranjero: qué dicen los datos',
+    d: 'El voto exterior cambió un solo escaño, las juntas electorales de A Coruña y Melilla han rechazado los recursos y no hay pruebas de manipulación. Ahora decide la Junta Electoral Central.',
+    href: '#bulo-cera-29n',
+  },
+  {
+    date: '2026-12-09',
+    tag: 'Bulo',
+    cls: 'bulo',
+    t: 'El vídeo del marroquí que «votó al PSOE por 50 euros» en Melilla es IA',
+    d: 'Está generado con inteligencia artificial, y sin nacionalidad no se puede votar en las generales. La Junta Electoral rechazó las quejas de PP y Vox; están recurriendo.',
+    href: '#bulo-melilla-ia',
+  },
+  {
+    date: '2026-12-10',
+    tag: 'Qué cambia',
+    t: 'Tras el 29N: qué quieren cambiar y si de verdad pueden',
+    d: 'Memoria democrática, el «ICE», papeles, Ley de Nietos, alquiler y amnistía: qué se propone, qué haría falta y qué no se puede hacer.',
+    href: '#cambios',
+  },
+  {
+    date: '2026-12-10',
+    tag: 'Bulo',
+    cls: 'bulo',
+    t: 'Los vídeos de «redadas» tras las elecciones son antiguos',
+    d: 'Los que han revisado Maldita y Newtral son de septiembre y octubre o de otro sitio. El nuevo Gobierno ni siquiera existe todavía.',
+    href: '#bulo-redadas-29n',
+  },
+  {
+    date: '2026-11-27',
+    tag: 'Bulo',
+    cls: 'bulo',
+    t: 'Feijóo y el millón de viviendas: la frase estaba recortada',
+    d: 'Negó haber prometido un millón de viviendas «públicas». La promesa sigue en su programa.',
+    href: '#bulo-feijoo-millon',
+  },
+  {
+    date: '2026-11-30',
+    tag: 'Bulo',
+    cls: 'bulo',
+    t: '¿Obligan a comer halal en los colegios?',
+    d: 'Casi siempre falso: lo que hay es la obligación de ofrecer menús adaptados, no de imponerlos.',
+    href: '#bulo-halal',
+  },
+];
+
+const AVISOS = [
+  {
+    id: '2026-12-10-seccion-actualidad',
+    fijo: true,
+    date: '2026-12-10',
+    said: 'Estrenamos sección: <b>Actualidad</b>. Lo que se está moviendo estos días, comprobado. Empezamos con lo que quieren cambiar tras el 29N (memoria democrática, «ICE», papeles, alquiler) y si de verdad pueden.',
+    v: 'Nueva sección',
+    cls: 'info',
+    href: '#actualidad',
+    anchor: 'actualidad',
+  },
+  {
+    id: '2026-12-10-cera',
+    date: '2026-12-10',
+    said: '«Han manipulado los votos del extranjero y de Melilla para el PSOE»',
+    v: 'Sin pruebas',
+    anchor: 'bulo-cera-29n',
+  },
+  {
+    id: '2026-12-10-melilla-ia',
+    date: '2026-12-09',
+    said: 'Vídeo de un marroquí: «Me pagaron 50 euros por meterme en el censo de Melilla y votar al PSOE»',
+    v: 'Falso',
+    anchor: 'bulo-melilla-ia',
+  },
+  {
+    id: '2026-12-10-redadas',
+    date: '2026-12-10',
+    said: '«Tras las elecciones ya han empezado las redadas y las deportaciones masivas»',
+    v: 'Falso',
+    anchor: 'bulo-redadas-29n',
+  },
+];

@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ojo al voto</title>
+<meta name="description" content="Ojo al voto: qué vota cada partido en las leyes que tocan tu sueldo, tu pensión y tu casa. Datos, fuentes y bulos desmontados, sin partidismo.">
+<meta name="theme-color" content="#ecebe6">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%23e3f36b'/><path d='M7 32C15 18 49 18 57 32C49 46 15 46 7 32Z' fill='%23fff' stroke='%231d1e21' stroke-width='4' stroke-linejoin='round'/><circle cx='32' cy='32' r='11' fill='%231d1e21'/><path d='M26.5 32.5l4 4 7.5-8.5' stroke='%23e3f36b' stroke-width='3.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ojo al voto">
+<meta property="og:title" content="Ojo al voto · Lo que se vota en el Congreso, en tu bolsillo">
+<meta property="og:description" content="Qué vota cada partido en las leyes que tocan tu sueldo, tu pensión y tu casa. Datos con fuente y bulos desmontados, sin partidismo.">
+<meta property="og:url" content="https://ojoalvoto.org/">
+<meta property="og:image" content="https://ojoalvoto.org/og-image.png">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<script>try{if(localStorage.getItem("oav-theme")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Urbanist:wght@400..700&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+ <a class="logo" href="#inicio"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M2 12C5 6.5 19 6.5 22 12C19 17.5 5 17.5 2 12Z"/><circle cx="12" cy="12" r="3.6"/><path d="M10.3 12.1l1.2 1.2 2.2-2.5"/></svg><span>Ojo al voto</span></a>
+ <span class="scrTitle" id="scrTitle">Inicio</span><button class="alertbtn" id="alertBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="alertPanel" aria-label="Alerta de bulos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 1 1 12 0v5l2 2H4z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg><span class="abadge" id="alertBadge" hidden>0</span></button><button class="themebtn" id="themeBtn" type="button" aria-label="Activar modo oscuro" aria-pressed="false"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+</div></header>
+
+<section class="band" id="inicio" data-screen="inicio"><div class="wrap hero">
+ <div>
+  <p class="kick">España 2008–2026 · actualizado el 30 de noviembre de 2026</p>
+  <h1>Tu sueldo, tu pensión y tu casa <span>se votan</span> en el Congreso</h1>
+  <p class="lead">Aquí puedes ver qué votó cada partido en las leyes que más afectan a quien vive de un salario, una pensión o un alquiler, y entender con datos por qué sube la vivienda, qué pasa con la migración o con la okupación. Sin consignas: hechos, fuentes y los argumentos de cada lado.</p>
+  <div class="pills"><a class="pill on" href="#cambios">Qué cambia tras el 29N</a><a class="pill" href="#" data-openchat>Pregunta a la web</a><a class="pill" href="#votaciones">Ver las votaciones</a><a class="pill" href="#entender">Entender la vivienda</a><a class="pill" href="#glosario">No entiendo una palabra</a></div>
+ </div>
+ <div>
+  <div class="collage">
+   <svg class="shapes" viewBox="0 0 560 480" aria-hidden="true">
+    <path d="M40 40 A150 150 0 0 1 40 340Z" fill="#ebe4d9"/>
+    <path d="M520 60 A140 140 0 0 0 520 340Z" fill="#1fb5c7"/>
+    <path class="bob" d="M240 10 L320 10 L280 80Z" fill="#f4876b"/>
+    <g stroke="#ebe4d9" stroke-width="2" fill="none" stroke-linejoin="round" transform="translate(212 70) scale(.85)"><path d="M10 80 75 20l65 60"/><path d="M24 68v70h102V68"/><path d="M62 138v-38h26v38"/><rect x="100" y="84" width="16" height="16"/><path d="M100 30v-16h14v29"/><circle cx="148" cy="44" r="9"/><path d="M155 50l22 22m-8-8 6-6m-1 13 6-6"/></g>
+   </svg>
+   <svg class="burst" style="left:2%;top:2%;width:11%" viewBox="0 0 40 40" aria-hidden="true"><g stroke="#ebe4d9" stroke-width="2.2" stroke-linecap="round"><path d="M20 2v36M2 20h36M7 7l26 26M33 7 7 33"/></g></svg>
+   <svg class="burst" style="right:6%;bottom:52%;width:9%" viewBox="0 0 40 40" aria-hidden="true"><g stroke="#f4876b" stroke-width="1.6" stroke-linecap="round"><path d="M20 4v32M4 20h32M9 9l22 22M31 9 9 31M14 5l12 30M5 14l30 12M26 5 14 35M35 14 5 26"/></g></svg>
+   <div class="badge"><svg viewBox="0 0 120 120"><g class="ring"><defs><path id="cir" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs><circle cx="60" cy="60" r="58" fill="#222326" stroke="#ebe4d9" stroke-width="1.5"/><text font-size="10.5" font-weight="700" fill="#ebe4d9" letter-spacing="2.2"><textPath href="#cir" textLength="282" lengthAdjust="spacing">CONGRESO NUEVO · 29N · CONGRESO NUEVO · 29N ·</textPath></text></g><circle cx="60" cy="60" r="26" fill="#ebe4d9"/><text x="60" y="58" text-anchor="middle" font-size="12" font-weight="800" fill="#222326">350</text><text x="60" y="71" text-anchor="middle" font-size="8" font-weight="700" fill="#222326">ESCAÑOS</text></svg></div>
+   <div class="hemiBox"><svg id="hemi" role="img" aria-label="Hemiciclo elegido el 29 de noviembre de 2026"></svg></div>
+  </div>
+  <div class="legend" id="hemiLeg"></div>
+  <p class="small">Congreso elegido el 29N: PP y Vox suman 184 escaños, 186 con UPN; la mayoría absoluta es 176. <span style="opacity:.8">Toca un partido para ver sus escaños, o el hemiciclo para repetir la animación.</span></p>
+ </div>
+</div>
+<div class="wrap"><div class="tiles">
+ <div class="tile t-vi"><b>1.221 €</b><span>Salario mínimo 2026, 14 pagas</span></div>
+ <div class="tile t-co"><b>10,18%</b><span>Paro (EPA), 3er trimestre 2026</span></div>
+ <div class="tile t-te"><b>2.355 €/m²</b><span>Precio de la vivienda, récord</span></div>
+ <div class="tile t-pu"><b>15,1 €/m²</b><span>Alquiler medio al mes, octubre</span></div>
+ <div class="tile t-gr"><b>25,7%</b><span>Personas en riesgo de pobreza o exclusión</span></div>
+</div></div>
+</section>
+
+<section class="band cream arc" id="queviene" data-screen="inicio"><div class="wrap">
+ <p class="kick">Nuevo · revisado el 10 de diciembre de 2026</p>
+ <h2>Tras el 29N: qué quieren cambiar y si de verdad pueden</h2>
+ <p class="lead">Estos días se oye de todo: que van a derogar la memoria democrática, que viene «un ICE como en Estados Unidos», que te quitan los papeles o la nacionalidad. Lo hemos mirado una por una: qué se ha propuesto de verdad, quién lo propone, qué haría falta para aprobarlo y qué no se puede hacer aunque quieran.</p>
+ <div class="qvnow"><b>Ahora mismo no ha cambiado ninguna ley.</b> El nuevo Gobierno todavía no existe: PP y Vox están negociando y la investidura se espera para después de Reyes. Hasta que algo salga en el BOE, todo sigue igual.</div>
+ <div class="qvchips"><a href="#chg-memoria">Memoria democrática</a><a href="#chg-ice">¿Un «ICE» en España?</a><a href="#chg-papeles">Papeles y regularización</a><a href="#chg-nietos">Ley de Nietos</a><a href="#chg-vivienda">Alquiler</a><a href="#chg-amnistia">Amnistía</a></div>
+ <a class="pill on qvgo" href="#cambios">Leer la explicación completa →</a>
+</div></section>
+
+<section class="band cream arc" id="votos" data-screen="inicio"><div class="wrap">
+ <p class="kick">Elecciones del 29N · votos y escaños</p>
+ <h2>¿Cómo se tiene mayoría absoluta con menos de la mitad de los votos?</h2>
+ <p class="lead">No todos los votos pesan lo mismo, y no es por culpa de nadie en concreto: es por cómo se reparten los diputados entre provincias. Va en tres pasos.</p>
+ <button type="button" class="pill on foldbtn" id="vsToggle" aria-expanded="false" aria-controls="vsOut">Ver la explicación <span aria-hidden="true">▾</span></button>
+ <div id="vsOut" hidden></div>
+</div></section>
+
+<section class="band arc" id="contacto" data-screen="inicio"><div class="wrap">
+ <p class="kick">Contacto</p>
+ <h2>¿Has encontrado algún error?</h2>
+ <p class="lead">Si ves un dato mal, una fuente que falta o algo que no se entiende, escríbenos. Lo comprobamos con la fuente oficial y, si hay que corregirlo, lo corregimos. También puedes proponernos temas o bulos que te hayan llegado.</p>
+ <div class="pills"><a class="pill on" href="mailto:sitetive@gmail.com?subject=Ojo%20al%20voto%3A%20he%20encontrado%20un%20error&amp;body=Secci%C3%B3n%20o%20dato%3A%0A%0AQu%C3%A9%20est%C3%A1%20mal%3A%0A%0AFuente%20(si%20la%20tienes)%3A%0A">Escríbenos un mail</a></div>
+ <p class="small">O copia la dirección: <b style="user-select:all">sitetive@gmail.com</b>. Si puedes, dinos en qué sección está y enlaza la fuente.</p>
+</div></section>
+
+<section class="band arc" id="votaciones" data-screen="votaciones"><div class="wrap">
+ <div class="pills subnav"><a class="pill on" href="#votaciones">Votaciones</a><a class="pill" href="#corrupcion">Corrupción</a></div>
+ <p class="kick" id="lawCount">Votaciones 2010–2026</p>
+ <h2>Qué votó cada partido en lo que toca tu bolsillo</h2>
+ <p class="lead">De la crisis de 2008 a hoy: reformas laborales, recortes, pensiones, alquiler y desahucios. Puedes verlo de dos formas: votación a votación, con lo que votó cada partido y por qué, o en una tabla para seguir a un partido durante 16 años.</p>
+ <div class="vswitch" role="tablist" aria-label="Cómo ver las votaciones"><button role="tab" aria-selected="true" data-v="list">📋 Votación a votación</button><button role="tab" aria-selected="false" data-v="table">▦ Tabla por partido</button></div>
+ <div id="viewList">
+ <div class="filters">
+  <div><div class="lbl">Tema</div><div class="pills" id="areaChips" style="margin:0"></div></div>
+  <div><div class="lbl">Etapa</div><div class="pills" id="eraChips" style="margin:0"></div></div>
+  <label><div class="lbl">Destacar el voto de</div><select id="partySel"></select></label>
+ </div>
+ <p class="small lawhint">👆 Pulsa una votación (o el botón ▶) para desplegarla y ver qué votó cada partido y por qué.</p>
+ <div class="laws" id="laws"></div>
+ <p class="small" style="margin-top:16px">Entre 2008 y 2009 el Gobierno aprobó medidas anticrisis (la deducción de 400 € en el IRPF, el Plan E de obras municipales), pero no hemos encontrado votaciones nominales comparables con desglose por partido; por eso la lista empieza en 2010.</p>
+ </div>
+ <div id="matriz" class="vtable" hidden>
+ <h3 style="margin-top:6px">Cada partido frente a cada votación</h3>
+ <p class="lead">Lee una fila para ver una votación entera, o una columna para seguir a un partido durante 16 años. En 2010–2023 «Sumar» recoge IU, ICV y Unidas Podemos; «Junts» recoge CiU y PDeCAT; «Bildu» recoge Amaiur.</p>
+ <div class="legendbar"><span><span class="vk vS">Sí</span> a favor</span><span><span class="vk vN">No</span> en contra</span><span><span class="vk vA">Abst.</span> se abstuvo</span><span><b style="color:#b9b2a6">·</b> sin escaños o sin dato</span><span><span class="tag up">Amplía</span><span class="tag down">Recorta</span><span class="tag mix">Mixto</span><span class="tag ind">Indirecto</span> efecto inmediato</span></div>
+ <div class="mxhint" id="mxHint"><span class="sw-ic" aria-hidden="true">👉</span><b>Desliza la tabla hacia la izquierda</b>: hay <b id="mxN">13</b> partidos. O toca uno para saltar a su columna:</div>
+ <div class="pills jump" id="mxJump"></div>
+ <div class="mxbox at-start" id="mxBox"><div class="mx" id="mxScroll"><table id="matrix"></table></div><button class="mxarr l" id="mxL" aria-label="Ver partidos anteriores">‹</button><button class="mxarr r" id="mxR" aria-label="Ver más partidos">›</button></div>
+ <p class="small" id="mxPos" aria-live="polite"></p>
+ <h3 style="margin-top:30px">Recuento por partido (léelo con cuidado)</h3>
+ <div class="step" style="margin:10px 0 14px"><p style="max-width:none"><b>Esto no es una nota a los partidos.</b> El recuento solo mide si votaron a favor de medidas con efecto inmediato positivo o negativo para salarios, pensiones o inquilinos. No mide si esas medidas funcionaron. Quien votó «No» a una medida que amplía puede haberlo hecho porque cree que a medio plazo cuesta empleo o reduce los pisos en alquiler, porque el decreto mezclaba muchas cosas, o por defender competencias autonómicas. Y quien votó «Sí» puede equivocarse si la medida no da el resultado esperado. Por eso el recuento solo sirve junto con los argumentos de cada ficha.</p></div>
+ <details class="src"><summary>Ver el recuento</summary><div class="mx"><table class="stack" id="tally"></table></div></details>
+ </div>
+</div></section>
+
+
+
+<section class="band arc" id="corrupcion" data-screen="votaciones"><div class="wrap">
+ <div class="pills subnav"><a class="pill" href="#votaciones">Votaciones</a><a class="pill on" href="#corrupcion">Corrupción</a></div>
+ <p class="kick">Corrupción</p>
+ <h2>Casos de corrupción y en qué punto están</h2>
+ <p class="lead">Para quien vive de un salario, la corrupción no es un tema lejano: cada euro desviado en una comisión es un euro que no llega a un hospital, a una escuela o a vivienda pública. Aquí solo damos como <b>probado</b> lo que un tribunal ha confirmado con sentencia firme.</p>
+ <p class="small">Mientras no hay condena firme, todo es <b>presunto</b>: estar investigado no es ser culpable. Y una condena a personas de un partido no significa que todos sus cargos ni sus votantes sean corruptos.</p>
+
+ <div class="grid2" style="margin-top:20px">
+  <div class="card"><h3>Cómo ve el mundo la corrupción en España</h3><p class="q">Índice de Percepción de la Corrupción: 0 = muy corrupto, 100 = muy limpio.</p><div class="fig"><svg id="cCPI"></svg></div><p class="small">Transparencia Internacional. Mide lo que opinan expertos y empresas, no los casos reales. En 2025 España sacó 55 puntos, su peor nota desde 2012, cuando se empezó a medir con esta escala.</p></div>
+  <div class="card"><h3>Antes de comparar partidos</h3>
+   <p>Contar casos por partido engaña si no se tiene en cuenta esto:</p>
+   <ul style="margin:.3em 0 0;padding-left:1.2em;font-size:15px;line-height:1.5">
+    <li><b>Quien más gobierna, más contratos firma</b> y más ocasiones tiene. PP y PSOE han gobernado el Estado, casi todas las comunidades y miles de ayuntamientos.</li>
+    <li><b>Los casos tardan 10 años o más.</b> Lo de hoy se juzgará en 2030; lo que se condena hoy pasó hace una década.</li>
+    <li><b>Hay casos en casi todos los colores</b> que han tocado poder, también en partidos autonómicos.</li>
+    <li>En nuestra búsqueda <b>no hemos encontrado causas con juicio abierto</b> contra cargos de Vox o de Sumar por corrupción. Han gobernado menos tiempo y en menos sitios; eso no garantiza nada en un sentido ni en otro.</li>
+   </ul></div>
+ </div>
+
+
+ <h3 style="margin-top:30px">Toda la democracia: condenas firmes por partido</h3>
+ <p class="small">Casos graves de ámbito nacional o autonómico, de 1977 a hoy, en los que un tribunal ha dictado <b>condena firme</b>. Cada caso se cuenta para el partido de los cargos condenados.</p>
+ <div class="grid2" style="margin-top:12px">
+  <div class="card"><h3>Casos con condena firme</h3><p class="q">Número de casos graves por partido, 1977–2026.</p><div class="rows" id="corrBars"></div>
+   <p class="small" style="margin-top:12px"><i class="sw" style="background:#f4876b"></i> confirmados · <i class="sw" style="background:repeating-linear-gradient(45deg,#f4876b 0 3px,transparent 3px 6px)"></i> firmeza por confirmar · «Varios» = casos con cargos de más de un partido (Malaya, Pretoria, Nóos, Tarjetas black).</p>
+   <p class="small">Ponemos todos los partidos con escaños. En esta lista, <b>Vox, Podemos, Sumar, ERC, Bildu y BNG no tienen ningún caso grave con condena firme</b>. Además, hay partidos que han sido condenados a pagar <b>como organización</b>, no solo sus cargos: el PP dos veces (Gürtel y la caja B), CDC una (Palau) y Unió otra (Pallerols).</p></div>
+  <div class="card"><h3>¿Quién es «el más corrupto»?</h3>
+   <p style="font-size:15px;margin:.2em 0 .6em">Con datos se puede decir esto, y nada más:</p>
+   <ul style="margin:0;padding-left:1.2em;font-size:15px;line-height:1.5">
+    <li><b>El PP es el partido con más condenas firmes</b>, seguido del PSOE. Pasa en esta lista y en todas las bases de datos que hemos consultado, aunque cada una cuente distinto.</li>
+    <li><b>PP y PSOE están muy por encima del resto</b> porque son los que más han gobernado: el Estado, casi todas las comunidades y miles de ayuntamientos.</li>
+    <li><b>Muchos casos del PP son autonómicos</b> (Valencia, Baleares, Madrid), donde gobernó con mayorías largas. El PSOE ha gobernado el Estado más años (unos 30 frente a 15).</li>
+    <li><b>Lo que no se puede medir es la corrupción que nunca se descubre.</b> Por eso nadie puede decir con datos qué partido es «más corrupto» de verdad: solo cuál tiene más condenas.</li>
+   </ul></div>
+ </div>
+ <details class="src" style="margin-top:14px"><summary>Ver los casos uno a uno</summary><div class="mx" style="color:#1b1b1b"><table class="stack" id="histTbl"></table></div></details>
+ <h3 style="margin-top:30px">Cinco casos clave, en detalle</h3>
+ <p class="small">Sentencias firmes o del Tribunal Supremo: ya no son acusaciones, son hechos probados.</p>
+ <div class="cases" id="cases"></div>
+ <details class="src" style="margin-top:22px"><summary>Causas abiertas, sin confirmar (pueden acabar en nada)</summary>
+  <div class="step" style="margin:12px 0;background:#2d2e33;color:var(--cr)"><p style="max-width:none"><b>Cuidado con estas.</b> Ninguna está probada. Algunas acabarán en condena y otras en absolución o archivo, como pasó con el caso Neurona de Podemos. En política se usan mucho para atacar al rival antes de que hable un juez, así que no las cuentes como corrupción demostrada.</p></div>
+  <div class="stlegend"><span class="st cond">Condena recurrible</span><span class="st pend">Juzgado, falta sentencia</span><span class="st juicio">Irá a juicio</span><span class="st inv">En investigación</span><span class="st arch">Archivado</span></div>
+  <div class="cases" id="casesOpen"></div>
+ </details>
+ <div class="step" style="margin-top:18px;background:#2d2e33;color:var(--cr)"><h3 style="color:var(--cr)">Un caso que no es de dinero, pero ha pesado mucho</h3><p style="max-width:none">En noviembre de 2025 el Supremo condenó al entonces fiscal general del Estado, Álvaro García Ortiz, a dos años de inhabilitación y 7.200 € de multa por filtrar el correo en el que la defensa de la pareja de Ayuso reconocía el fraude fiscal. Dos magistradas votaron en contra de la condena. No es corrupción económica, pero se usa mucho en el debate.</p></div>
+</div></section>
+
+<section class="band cream arc" id="actualidad" data-screen="actualidad"><div class="wrap">
+ <p class="kick">Actualidad · se revisa a menudo</p>
+ <h2>Lo que se está moviendo ahora, comprobado</h2>
+ <p class="lead">Aquí ponemos lo que está pasando estos días: cambios que se anuncian, bulos que corren y dudas que nos llegan. Cuando algo deja de ser actualidad, lo quitamos o lo pasamos a su sitio en el resto de la web.</p>
+ <p class="small" id="actUpd"></p>
+ <div class="acts" id="actList"></div>
+</div></section>
+
+<section class="band arc" id="cambios" data-screen="actualidad"><div class="wrap">
+ <p class="kick">Tras el 29N · revisado el 10 de diciembre de 2026</p>
+ <h2>Qué quieren cambiar y si de verdad pueden hacerlo</h2>
+ <p class="lead">Aquí no te decimos si estas medidas son buenas o malas: eso lo decides tú. Te contamos qué se ha propuesto, qué haría falta para aprobarlo, qué cambiaría en la práctica y qué no se puede hacer aunque haya mayoría. Hablamos de propuestas y de leyes, no de personas.</p>
+
+ <h3 class="chgh">Dónde estamos</h3>
+ <ol class="tline">
+  <li class="done"><b>29 nov</b><span>Elecciones. PP 132, PSOE 117, Vox 52. El PSOE ganó un escaño en A Coruña al contar el voto del extranjero. PP, Vox y UPN suman 186; la mayoría absoluta es 176.</span></li>
+  <li class="done"><b>2 dic</b><span>PP y Vox empiezan a negociar un programa de Gobierno.</span></li>
+  <li><b>23 dic</b><span>Se constituyen las nuevas Cortes. Es la fecha que se han puesto para cerrar el acuerdo, que prometen publicar entero.</span></li>
+  <li><b>Enero</b><span>Investidura de Feijóo, previsiblemente después de Reyes.</span></li>
+  <li><b>Después</b><span>Cada cambio tiene que aprobarse y salir en el BOE. <b>Hasta entonces, las leyes actuales siguen en vigor.</b></span></li>
+ </ol>
+
+ <h3 class="chgh">Qué hace falta para cambiar cada cosa</h3>
+ <p class="small" style="margin-top:0">No todo se aprueba igual. Cuanto más importante es la norma, más votos hacen falta. PP, Vox y UPN tienen <b>186</b>.</p>
+ <div class="ladder" id="ladder"></div>
+ <div class="chgnote"><b>Y aunque tengan los votos, hay límites:</b> el Tribunal Constitucional puede anular leyes; los jueces revisan caso por caso; las normas de la Unión Europea y el Convenio Europeo de Derechos Humanos están por encima de las leyes españolas; y la Constitución prohíbe castigar o quitar derechos <b>hacia atrás</b> (artículo 9.3).</div>
+
+ <h3 class="chgh">Medida por medida</h3>
+ <p class="small" style="margin-top:0">Toca cada una para desplegarla.</p>
+ <div id="chgList" class="chglist"></div>
+
+ <h3 class="chgh">Bulos que circulan desde el 29N</h3>
+ <p class="small" style="margin-top:0">Desde las elecciones circulan vídeos de «redadas» y «deportaciones masivas». Los que han revisado los verificadores son antiguos o de otro sitio. Unos los comparten para celebrarlo y otros para meter miedo; en los dos casos, son falsos.</p>
+ <div id="chgBulos" class="cases"></div>
+
+ <h3 class="chgh">Si esto te afecta</h3>
+ <div class="keys"><div class="kc alt"><h4>Lo que te recomendamos</h4><ol>
+  <li><b>No hagas nada por miedo a un vídeo.</b> Hasta que algo salga en el BOE, nada ha cambiado. Comprueba antes de compartir: Maldita tiene WhatsApp (+34 644 229 319).</li>
+  <li><b>Si tienes papeles, siguen valiendo hasta su fecha.</b> Lo importante es renovar o modificar a tiempo. Si tu permiso es de la regularización de 2026, mira con tiempo qué tienes que pedir al acabar el año.</li>
+  <li><b>Si tienes un trámite pendiente</b> (arraigo, nacionalidad, Ley de Nietos), consulta con un abogado de extranjería, el turno de oficio de tu colegio de abogados o una ONG de tu zona.</li>
+  <li><b>Critica las propuestas, no a la gente.</b> Puedes estar en contra de una ley sin señalar a tus vecinos, y a favor sin celebrar el miedo de nadie.</li>
+ </ol></div></div>
+</div></section>
+
+<section class="band cream arc" id="bulos" data-screen="actualidad"><div class="wrap">
+ <p class="kick">Bulos y datos falsos</p>
+ <h2>Mentiras que se han usado y cómo pillarlas</h2>
+ <p class="lead">Un bulo es una noticia o un dato falso que se difunde para que te enfades o cambies de opinión. Hay dos tipos: los que dicen los propios políticos (a veces un error, a veces a propósito) y los que corren por WhatsApp y redes sin firma. Abajo hay ejemplos de los dos, comprobados por verificadores independientes (Maldita y Newtral).</p>
+ <div class="step" style="margin:6px 0 18px"><p style="max-width:none"><b>¿Quién miente más?</b> No damos un ranking: los verificadores solo revisan una parte de lo que se dice, y elegir qué revisan ya influye en el resultado. Lo que sí muestran es que <b>se han pillado datos falsos o engañosos a dirigentes de todos los partidos grandes</b>, incluidos presidentes del Gobierno y líderes de la oposición.</p></div>
+
+ <div class="step" style="margin:0 0 18px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between"><p style="margin:0;max-width:none"><b>¿Te ha llegado un mensaje y no sabes si es verdad?</b> Abre el chat y busca el tema entre las preguntas: te contamos qué parte es cierta.</p><a class="pill on" href="#" data-openchat>Abrir el chat</a></div>
+ <h3>Dichos por políticos</h3>
+ <div class="cases" id="bulosPol"></div>
+
+ <h3 style="margin-top:30px">Bulos que corren por redes (sin firma)</h3>
+ <p class="small">Muchos se fabrican contra todos los líderes. Y una buena parte van contra los inmigrantes. Su efecto es enfrentar a los trabajadores de aquí y a los de fuera, que comparten el mismo problema de sueldos y alquileres.</p>
+ <div class="cases" id="bulosRed"></div>
+
+ <h3 style="margin-top:30px">Cómo pillar un bulo en 30 segundos</h3>
+ <div class="steps">
+  <div class="step"><div class="n">1</div><h3>¿Te ha enfadado mucho?</h3><p>Es la primera señal. Los bulos están hechos para que reacciones rápido y lo reenvíes sin pensar.</p></div>
+  <div class="step"><div class="n">2</div><h3>¿Quién lo firma?</h3><p>Si no hay un medio conocido ni una fuente oficial detrás, desconfía. «Me lo ha pasado un amigo» no es una fuente.</p></div>
+  <div class="step"><div class="n">3</div><h3>Busca la cifra</h3><p>Los datos de paro, ayudas o precios salen del INE, del BOE o de los ministerios. Si la cifra no aparece en ningún sitio oficial, mala señal.</p></div>
+  <div class="step"><div class="n">4</div><h3>Pregunta a un verificador</h3><p>Maldita tiene un chat de WhatsApp (+34 644 229 319) y Newtral un buscador. Escribe dos palabras clave y «bulo» en un buscador.</p></div>
+ </div>
+</div></section>
+
+<section class="band arc" id="bolsillo" data-screen="bolsillo"><div class="wrap">
+ <p class="kick">Lo que ha pasado en tu bolsillo</p>
+ <h2>Salarios, paro, pobreza y vivienda desde 2008</h2>
+ <p class="lead">Las franjas marcan quién gobernaba: Zapatero (PSOE) hasta diciembre de 2011, Rajoy (PP) hasta junio de 2018, Sánchez (PSOE) desde entonces. Ojo: que algo cambie bajo un Gobierno no prueba que lo cause él; también influyen la economía mundial, los tipos de interés, la pandemia o la inflación.</p>
+ <div class="grid2">
+  <div class="card"><h3>Salario mínimo</h3><p class="q">¿Cuánto cobra, como mínimo, alguien a jornada completa?</p><div class="fig"><svg id="cSMI"></svg></div><p class="small">€ brutos al mes en 14 pagas. Se fija por real decreto, sin votación en el Congreso.</p></div>
+  <div class="card"><h3>Paro</h3><p class="q">¿Cuántas personas que buscan trabajo no lo encuentran?</p><div class="fig"><svg id="cParo"></svg></div><p class="small">% de la población activa, media anual (EPA, INE). 2025 aproximado; 2026, media de enero a septiembre.</p></div>
+  <div class="card"><h3>Riesgo de pobreza o exclusión</h3><p class="q">¿Cuánta gente vive con poco, pasa privaciones o casi no trabaja?</p><div class="fig"><svg id="cArope"></svg></div><p class="small">% de la población (tasa AROPE, INE). Cada año usa los ingresos del año anterior.</p></div>
+  <div class="card"><h3>Precio de la vivienda</h3><p class="q">¿Cuánto cuesta un metro cuadrado de piso?</p><div class="fig"><svg id="cViv"></svg></div><p class="small">€/m², valor tasado del Ministerio de Vivienda, trimestres disponibles. Es el máximo nominal de la serie.</p></div>
+ </div>
+ <div class="card" style="margin-top:18px">
+  <h3>¿Cuántos años de salario mínimo cuesta un piso de 80 m²?</h3>
+  <p class="q">Cálculo propio: precio × 80 ÷ salario mínimo anual. Sin impuestos, hipoteca ni gastos. Sirve para comparar épocas, no para planificar una compra.</p>
+  <div class="rows" id="effort"></div>
+  <p class="small" style="margin-top:10px">Con el salario medio la foto es peor: entre 2015 y 2025 la vivienda subió un 84,6% y el salario medio un 27,9% hasta 2024 (INE). Desde 2018 el salario mínimo subió más deprisa que la vivienda, así que el esfuerzo bajó; desde 2024 vuelve a subir porque los precios corren más que los sueldos. Tinsa calcula que comprar exige ya el 36,9% de la renta de un hogar medio.</p>
+ </div>
+</div></section>
+
+<section class="band cream arc" id="entender" data-screen="entender"><div class="wrap">
+ <p class="kick">Para entender, no para convencer</p>
+ <h2>Los temas que más preocupan, explicados con calma</h2>
+ <p class="lead">Cada tema tiene lo mismo: qué dicen los datos, por qué pasa, cómo afecta a quien vive de su trabajo, qué propone cada lado y qué puedes hacer tú.</p>
+ <div class="ttabs" id="ttabs" role="tablist"></div>
+ <div id="topic"></div>
+</div></section>
+
+
+
+<section class="band arc" id="ayuntamientos" data-screen="mas"><div class="wrap">
+ <div class="pills subnav"><a class="pill" href="#ayuntamientos">Ayuntamientos</a><a class="pill" href="#glosario">Glosario</a><a class="pill" href="#fuentes">Método y fuentes</a></div>
+ <p class="kick">Lo más cercano</p>
+ <h2>¿Quién gobierna en las capitales?</h2>
+ <p class="lead">Tu ayuntamiento decide sobre vivienda pública municipal, licencias de pisos turísticos, autobuses, el IBI o las ayudas sociales de urgencia. Estas son las 50 capitales de provincia, más Ceuta y Melilla y las capitales autonómicas Mérida y Santiago de Compostela. Las próximas elecciones municipales son el 23 de mayo de 2027.</p>
+ <div class="rows" id="capCount" style="max-width:620px;margin:10px 0 24px"></div>
+ <div class="caps" id="caps"></div>
+ <p class="small" style="margin-top:14px">Partido de la alcaldía según la constitución de 2023 (FEMP), con los cambios de partido posteriores conocidos: León (PSOE, julio de 2023) y Pamplona (EH Bildu, moción de censura de diciembre de 2023). Puede haber relevos de alcalde dentro del mismo partido. * Ceuta y Melilla tienen presidente-alcalde.</p>
+</div></section>
+
+<section class="band cream arc" id="glosario" data-screen="mas"><div class="wrap">
+ <p class="kick">Diccionario de bolsillo</p>
+ <h2>Las palabras raras, en cristiano</h2>
+ <div class="gl" id="gloss"></div>
+</div></section>
+
+<section class="band arc" id="fuentes" data-screen="mas"><div class="wrap">
+ <p class="kick">Cómo se ha hecho</p>
+ <h2>Método y fuentes</h2>
+ <p><b>Qué votaciones hay:</b> una selección de votaciones de alto impacto en empleo, pensiones, vivienda e impuestos, no todas las leyes aprobadas. <b>Cómo se etiquetan:</b> solo por su efecto directo en salarios, pensiones, prestaciones o protección de inquilinos; el efecto final está en los argumentos. <b>Limitaciones:</b> algunos votos de partidos pequeños no constan por separado y aparecen como «·»; los resultados del 29N son provisionales; las cifras marcadas como cálculo propio son aproximaciones para comparar.</p>
+ <div class="step" style="margin:16px 0;background:#1d1e21;color:#ebe4d9"><h3 style="color:#ebe4d9">Esta web no es de ningún partido</h3><p style="max-width:none">Ponerse en el lugar de quien vive de un sueldo no es ser de izquierdas ni de derechas: hay trabajadores que votan a todos los partidos. Por eso aquí cada postura tiene el mismo espacio, cada dato lleva su fuente y no decimos a quién votar. Las etiquetas «Amplía» y «Recorta» miden <b>lo que cambia de inmediato</b> en tu nómina, tu pensión o tu contrato; no dicen quién tiene razón. La derecha suele defender sus votos pensando en el empleo, el coste o la oferta de vivienda a medio plazo, y la izquierda en la protección inmediata. Juzga tú con los argumentos de cada ficha.</p></div>
+
+ <details class="src" open><summary>Fuentes consultadas</summary><ul id="srcs"></ul></details>
+</div>
+<footer><div class="wrap">Web divulgativa e independiente de cualquier partido. Si ves un error, compáralo con la fuente enlazada: manda siempre el dato oficial.</div></footer>
+</section>
+
+<div class="alertpanel" id="alertPanel" role="dialog" aria-label="Alerta de bulos" hidden>
+ <div class="aphead"><div><b>🚨 Alerta de bulos</b><span>Lo último que circula, comprobado</span></div><button class="apx" id="alertX" type="button" aria-label="Cerrar">✕</button></div>
+ <div class="aplist" id="alertList"></div>
+ <a class="apall" href="#bulos">Ver todos los bulos →</a>
+</div>
+<button class="askbtn" id="askBtn" aria-haspopup="dialog" aria-controls="chat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg><span>Pregunta</span></button>
+<div class="chat" id="chat" role="dialog" aria-modal="true" aria-labelledby="chatT" hidden>
+ <div class="chathead"><div><b id="chatT">Pregunta a la web</b><span>Respuestas comprobadas · sin IA</span></div><button class="chatx" id="chatX" aria-label="Cerrar">✕</button></div>
+ <div class="chatlog" id="chatLog" aria-live="polite">
+  <div class="msg bot" id="hello">Hola 👋 Elige un tema y te iré proponiendo preguntas. <b>No soy una inteligencia artificial</b>: todas las respuestas están escritas y comprobadas con los datos de esta web.</div>
+ </div>
+ <div class="chatsug" id="chatSug"></div>
+ <form class="chatform" id="chatForm" hidden><textarea id="chatIn" rows="2" maxlength="600" placeholder="O escribe tu pregunta aquí" aria-label="Tu pregunta"></textarea><button class="pill on" id="chatSend" type="submit">Enviar</button></form>
+ <p class="chatnote">Sin inteligencia artificial: las respuestas están escritas a mano con los datos de esta web y sus fuentes. Tus preguntas no salen de tu navegador ni se guardan.</p>
+</div>
+<nav class="tabbar" aria-label="Pantallas">
+ <a href="#inicio" data-s="inicio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"/></svg><span>Inicio</span></a>
+ <a href="#votaciones" data-s="votaciones"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10h16v10H4zM9 10V4h6v6M9 15h6"/></svg><span>Votos</span></a>
+ <a href="#actualidad" data-s="actualidad"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11l3 3v13H5z"/><path d="M8 9h8M8 13h8M8 17h5"/><circle cx="18.5" cy="5.5" r="2.5" class="dot"/></svg><span>Actualidad</span></a>
+ <a href="#bolsillo" data-s="bolsillo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5M4 19h16M7 15l4-5 3 3 5-6"/></svg><span>Bolsillo</span></a>
+ <a href="#entender" data-s="entender"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5V14M12 17.5v.5"/></svg><span>Entender</span></a>
+ <a href="#ayuntamientos" data-s="mas"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/></svg><span>Más</span></a>
+</nav>
+<script src="data/votaciones.js"></script>
+<script src="data/economia.js"></script>
+<script src="data/elecciones.js"></script>
+<script src="data/temas.js"></script>
+<script src="data/ayuntamientos.js"></script>
+<script src="data/glosario.js"></script>
+<script src="data/fuentes.js"></script>
+<script src="data/corrupcion.js"></script>
+<script src="data/bulos.js"></script>
+<script src="data/cambios.js"></script>
+<script src="data/actualidad.js"></script>
+<script src="data/chat.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

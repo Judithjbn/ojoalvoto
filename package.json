@@ -1,0 +1,14 @@
+{
+  "name": "ojoalvoto",
+  "private": true,
+  "description": "Ojo al voto: qué vota cada partido en las leyes que tocan tu sueldo, tu pensión y tu casa.",
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "format": "prettier --write \"js/**/*.js\" \"data/**/*.js\" \"css/**/*.css\" \"scripts/**/*.mjs\"",
+    "format:check": "prettier --check \"js/**/*.js\" \"data/**/*.js\" \"css/**/*.css\" \"scripts/**/*.mjs\"",
+    "dev": "npx --yes serve ."
+  },
+  "devDependencies": {
+    "prettier": "^3.3.0"
+  }
+}

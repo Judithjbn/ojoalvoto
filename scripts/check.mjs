@@ -7,7 +7,7 @@ const ctx = {};
 vm.createContext(ctx);
 vm.runInContext(
   files.map(f => fs.readFileSync(f, 'utf8')).join('\n') +
-    ';this.D={ACTUALIDAD,AVISOS,BULOS_REDES,BULOS_POLITICOS,MEDIDAS_29N,FUENTES,TEMAS,FAQ};',
+    ';this.D={ACTUALIDAD,AVISOS,BULOS_REDES,BULOS_POLITICOS,MEDIDAS_29N,FUENTES,TEMAS,FAQ,CASOS};',
   ctx
 );
 const D = ctx.D;
@@ -31,6 +31,16 @@ const VEREDICTOS = [
   'Nueva sección',
 ];
 
+// Estados de las causas judiciales, para avisos que llevan a un caso de Corrupción
+const ESTADOS = [
+  'Condena firme',
+  'Condena recurrible',
+  'Juzgado, falta sentencia',
+  'Irá a juicio',
+  'En investigación',
+  'Archivado',
+];
+
 const htmlIds = new Set([...html.matchAll(/\sid="([^"]+)"/g)].map(m => m[1]));
 const dataIds = new Map();
 const addId = (id, where) => {
@@ -41,6 +51,7 @@ const addId = (id, where) => {
 D.BULOS_REDES.forEach((b, i) => addId(b.id, `BULOS_REDES[${i}]`));
 D.BULOS_POLITICOS.forEach((b, i) => addId(b.id, `BULOS_POLITICOS[${i}]`));
 D.MEDIDAS_29N.forEach((m, i) => addId(m.id, `MEDIDAS_29N[${i}]`));
+D.CASOS.forEach((x, i) => x.id && addId(x.id, `CASOS[${i}]`));
 const exists = id =>
   htmlIds.has(id) || dataIds.has(id) || (id.startsWith('t-') && D.TEMAS.some(t => 't-' + t.id === id));
 
@@ -81,7 +92,7 @@ D.AVISOS.forEach((a, i) => {
   if (!isDate(a.date)) err(w, `fecha "${a.date}" no es AAAA-MM-DD`);
   if (a.hasta && !isDate(a.hasta)) err(w, `"hasta" "${a.hasta}" no es AAAA-MM-DD`);
   if (!a.anchor || !exists(a.anchor)) err(w, `"anchor" "${a.anchor}" no existe en la web`);
-  if (!VEREDICTOS.includes(a.v)) warn(w, `etiqueta "${a.v}" poco habitual`);
+  if (!VEREDICTOS.includes(a.v) && !ESTADOS.includes(a.v)) warn(w, `etiqueta "${a.v}" poco habitual`);
 });
 
 const urls = new Map();

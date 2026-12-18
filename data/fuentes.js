@@ -43,6 +43,138 @@ const FUENTES = [
     'https://www.diaridetarragona.com/espana/266956/audiencia-nacional-deja-visto-sentencia-juicio-kitchen.html',
   ],
   [
+    'elDiario.es (sentencia Kitchen)',
+    'https://www.eldiario.es/politica/justicia-sentencia-guerra-sucia-pp-sabotear-investigacion-mayor-caso-corrupcion_1_13739034.html',
+  ],
+  [
+    'Telecinco (sentencia Kitchen)',
+    'https://www.telecinco.es/noticias/espana/20261215/sentencia-caso-kitchen-por-que-fernandez-diaz-ha-sido-condenado_18_020977258.html',
+  ],
+  [
+    'Poder Judicial (sentencia de la trama eólica)',
+    'https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Valladolid-condena-a-seis-acusados-y-absuelve-a-otros-cinco-en-el-caso-de-la-Trama-Eolica',
+  ],
+  [
+    'elDiario.es (trama eólica)',
+    'https://www.eldiario.es/castilla-y-leon/tribunales/justicia-condena-seis-acusados-trama-eolica-31-anos-prision-multas-428-millones-euros_1_13710980.html',
+  ],
+  [
+    'elDiario.es (Fiscalía Europea en la sede de Vox)',
+    'https://www.eldiario.es/politica/fiscalia-europea-entra-sede-vox-caso-asistentes-buxade_1_13742751.html',
+  ],
+  [
+    'elDiario.es (lo que se llevó la UDEF de la sede de Vox)',
+    'https://eldiario.es/politica/volcado-correos-contratos-incautados-horas-udef-sede-vox_1_13745279.html',
+  ],
+  [
+    'Euronews (inmunidad de cinco eurodiputados)',
+    'https://euronews.com/2026/12/16/eu-prosecutors-seek-to-strip-five-meps-of-immunity-in-fraud-probes',
+  ],
+  [
+    'Infobae (EFE, agentes en la sede de Vox)',
+    'https://www.infobae.com/america/agencias/2026/12/17/agentes-acuden-a-la-sede-del-ultraderechista-vox-por-un-presunto-fraude-en-la-eurocamara/',
+  ],
+  [
+    'Ara (sentencia Kitchen)',
+    'https://es.ara.cat/politica/audiencia-nacional-condena-jorge-fernandez-diaz-doce-anos-prision-caso-kitchen_1_5944008.html',
+  ],
+  [
+    'Diari Més / ACN (sentencia Kitchen)',
+    'https://www.diarimes.com/es/actualidad/261215/condenado-12-anos-3-meses-prision-exministro-fernandez-diaz-operacion-kitchen_247178.html',
+  ],
+  [
+    'Vozpópuli (reacción del PP a la sentencia Kitchen)',
+    'https://www.vozpopuli.com/espana/politica/feijoo-acata-la-sentencia-del-caso-kitchen-y-da-por-hecho-que-no-hay-lawfare.html',
+  ],
+  [
+    'Vozpópuli (reacción de Rajoy a la sentencia Kitchen)',
+    'https://www.vozpopuli.com/espana/politica/primera-valoracion-de-rajoy-sobre-la-sentencia-del-caso-kitchen-el-procedimiento-penal-aun-no-ha-terminado.html',
+  ],
+  [
+    'Diario de Valladolid (trama eólica)',
+    'https://www.diariodevalladolid.es/valladolid/261202/288797/sentencia-trama-eolica-condenan-a-15-anos-de-carcel-al-ex-viceconsejero-de-economia-de-castilla-y-leon.html',
+  ],
+  [
+    'Infobae, agencias (versión de Vox)',
+    'https://www.infobae.com/espana/agencias/2026/12/18/vox-defiende-que-los-asesores-locales-pueden-trabajar-para-eurodiputados-y-ve-desproporcionado-el-requerimiento/',
+  ],
+  [
+    'COPE (directo de la Fiscalía Europea en la sede de Vox)',
+    'https://www.cope.es/actualidad/espana/al-minuto/directo-fiscalia-europea-policia-acuden-sede-vox-pedir-investigar-buxade-20261217_3495518.html',
+  ],
+  [
+    'El Español (la UDEF en la sede de Vox)',
+    'https://www.elespanol.com/espana/politica/20261217/udef-entra-sede-vox-pedir-fiscalia-europea-investigar-buxade-contratos-asistentes/1003744497945_0.html',
+  ],
+  [
+    'Público (Fiscalía Europea en la sede de Vox)',
+    'https://www.publico.es/politica/fiscalia-europea-acude-sede-vox-pedir-investigar-buxade.html',
+  ],
+  [
+    'Público (lo que se sabe de la investigación a Buxadé)',
+    'https://www.publico.es/politica/fraude-malversacion-siete-asistentes-locales-sabe-investigacion-europea-buxade.html',
+  ],
+  [
+    'El Salto (Fiscalía Europea y UDEF en la sede de Vox)',
+    'https://www.elsaltodiario.com/vox/fiscalia-europea-udef-acuden-sede-vox-investigando-presuntos-delitos-buxade',
+  ],
+  [
+    'El Nacional (Fiscalía Europea en la sede de Vox)',
+    'https://www.elnacional.cat/es/politica/fiscalia-europea-entra-en-sede-vox-por-caso-investigacion-jorge-buxade_1741659_102.html',
+  ],
+  [
+    'Naiz / Europa Press (inmunidad de Buxadé)',
+    'https://www.naiz.eus/es/info/noticia/20261216/la-fiscalia-europea-pide-levantar-la-inmunidad-a-buxade-vox-por-contratos-a-asistentes',
+  ],
+  [
+    'Público (hechos probados de la sentencia Kitchen)',
+    'https://www.publico.es/politica/tribunales/nueve-hechos-probados-sentencia-kitchen-operacion-orquestada-cupula-interior-pp-cargo-fondos-reservados.html',
+  ],
+  [
+    'Público (Rajoy y Cospedal en la sentencia Kitchen)',
+    'https://www.publico.es/politica/tribunales/sentencia-kitchen-senala-rajoy-cospedal-acreditar-operacion-proteger-cupula-pp.html',
+  ],
+  [
+    'infoLibre (sentencia Kitchen y Rajoy)',
+    'https://www.infolibre.es/politica/tribunal-concluye-kitchen-buscaba-proteger-rajoy-no-valora-veracidad-declaracion_1_2242836.html',
+  ],
+  [
+    'Público (sentencia de la trama eólica)',
+    'https://www.publico.es/politica/tribunales/justicia-condena-15-anos-exviceconsejero-castilla-leon-implicado-trama-eolica.html',
+  ],
+  [
+    'El Periódico de la Energía (sentencia de la trama eólica)',
+    'https://elperiodicodelaenergia.com/condenado-a-15-anos-de-carcel-el-exviceconsejero-rafael-delgado-por-la-trama-eolica-de-castilla-y-leon/',
+  ],
+  [
+    'elDiario.es (operación contra la financiación de SALF)',
+    'https://www.eldiario.es/politica/policia-lanza-operacion-partido-alvise-financiacion-ilegal-tres-detenidos_1_13746154.html',
+  ],
+  [
+    'Público (detenidos por la financiación de SALF)',
+    'https://www.publico.es/politica/policia-detiene-tres-personas-operacion-partido-alvise-perez-financiacion-ilegal.html',
+  ],
+  [
+    'infoLibre (detenidos por la financiación de SALF)',
+    'https://www.infolibre.es/politica/tres-detenidos-operacion-policial-partido-alvise-perez-presunta-financiacion-ilegal_1_2242968.html',
+  ],
+  [
+    'Euronews (detenidos por la financiación de SALF)',
+    'https://es.euronews.com/2026/12/18/detenidos-3-empresarios-por-la-presunta-financiacion-ilegal-del-partido-de-alvise',
+  ],
+  [
+    'Infobae / EFE (detenidos por la financiación de SALF)',
+    'https://www.infobae.com/espana/agencias/2026/12/18/tres-empresarios-detenidos-en-relacion-a-la-presunta-financiacion-irregular-de-alvise/',
+  ],
+  [
+    'Telecinco (detenidos por la financiación de SALF)',
+    'https://www.telecinco.es/noticias/espana/20261218/investigan-partido-alvise-perez-financiacion-ilegal-tres-detenidos_18_021003470.html',
+  ],
+  [
+    'Ara (Fiscalía Europea y Buxadé)',
+    'https://es.ara.cat/politica/fiscalia-europea-pide-levantar-inmunidad-lider-vox-eurocamara-investigar-contratos-sospecha_1_5944983.html',
+  ],
+  [
     'Noticias de Navarra',
     'https://www.noticiasdenavarra.com/politica/2026/05/14/juicio-pujol-queda-visto-sentencia-11070303.amp.html',
   ],

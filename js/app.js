@@ -647,22 +647,24 @@ new MutationObserver(() => {
     arch: 'Archivado',
   };
   const pchip = (k, lbl) =>
-    `<span class="pchip"><i class="sw" style="background:${PARTIDOS[k].c}"></i>${lbl || PARTIDOS[k].n}</span>`;
+    `<span class="pchip"><i class="sw" style="background:${PARTIDOS[k] ? PARTIDOS[k].c : HCOL[k] || '#a9a6a0'}"></i>${lbl || (PARTIDOS[k] ? PARTIDOS[k].n : HLAB[k] || k)}</span>`;
 
   function renderCases() {
     const card = c =>
-      `<article class="case"><div class="meta">${pchip(c.p, c.lbl)}<span>${c.yrs}</span></div><h3>${c.name}</h3><div><span class="st ${c.st}">${c.stx || STX[c.st]}</span></div><p>${c.what}</p><p class="note">${c.note}</p><a class="srcl" href="${c.src[1]}">Fuente: ${c.src[0]}</a></article>`;
-    $('#cases').innerHTML = CASOS.filter(c => c.conf)
+      `<article class="case"${c.id ? ` id="${c.id}"` : ''}><div class="meta">${pchip(c.p, c.lbl)}<span>${c.yrs}</span></div><h3>${c.name}</h3><div><span class="st ${c.st}">${c.stx || STX[c.st]}</span></div><p>${c.what}</p><p class="note">${c.note}</p><a class="srcl" href="${c.src[1]}">Fuente: ${c.src[0]}</a>${c.more ? `<p class="srcl">También: ${c.more.map(m => `<a href="${m[1]}">${m[0]}</a>`).join(' · ')}</p>` : ''}</article>`;
+    const hoy = new Date().toISOString().slice(0, 10);
+    const enAct = c => c.actualidad && c.actualidad >= hoy;
+    const act = CASOS.filter(enAct);
+    $('#cases').innerHTML = CASOS.filter(c => c.conf && !enAct(c))
       .map(card)
       .join('');
-    $('#casesOpen').innerHTML = CASOS.filter(c => !c.conf)
+    $('#casesOpen').innerHTML = CASOS.filter(c => !c.conf && !enAct(c))
       .map(card)
       .join('');
-    return;
-    $('#cases').innerHTML = CASOS.map(
-      c =>
-        `<article class="case"><div class="meta">${pchip(c.p, c.lbl)}<span>${c.yrs}</span></div><h3>${c.name}</h3><div><span class="st ${c.st}">${c.stx || STX[c.st]}</span></div><p>${c.what}</p><p class="note">${c.note}</p><a class="srcl" href="${c.src[1]}">Fuente: ${c.src[0]}</a></article>`
-    ).join('');
+    $('#casesAct').innerHTML = act.map(card).join('');
+    $('#actCorr').hidden = !act.length;
+    $('#corrActNote').hidden = !act.length;
+    $('#corrActList').innerHTML = act.map(c => `<a href="#${c.id}">${c.name}</a>`).join(' · ');
   }
 
   const vcls = v => (/Engañoso|Sin pruebas|Casi/.test(v) ? 'pend' : 'firme');
@@ -1098,6 +1100,16 @@ new MutationObserver(() => {
       }
       target = $('#ttabs') || document.getElementById('entender');
     }
+    const det = target && target.closest ? target.closest('details') : null;
+    if (det && !det.open) {
+      det.open = true;
+      setTimeout(() => {
+        target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        target.classList.remove('flash');
+        void target.offsetWidth;
+        target.classList.add('flash');
+      }, 150);
+    }
     const hostSec = target && target.closest ? target.closest('section[data-screen]') : null;
     const scr = hostSec ? hostSec.dataset.screen : 'inicio';
     let first = true;
@@ -1235,7 +1247,7 @@ new MutationObserver(() => {
         tt: toks(c.name).map(x => x),
         strong: toks(c.name.replace(/^Caso /, '')),
         a: () =>
-          `**${c.name}** (${c.lbl || PARTIDOS[c.p].n}, ${c.yrs})\n**Situación:** ${c.stx || STX[c.st]}${c.conf ? '' : ' — ⚠️ no está probado: es una causa abierta y puede acabar en absolución o archivo.'}\n\n${strip(c.what)}\n\n${strip(c.note)}\n\nMás en [Corrupción](#corrupcion).`,
+          `**${c.name}** (${c.lbl || (PARTIDOS[c.p] ? PARTIDOS[c.p].n : HLAB[c.p] || c.p)}, ${c.yrs})\n**Situación:** ${c.stx || STX[c.st]}${c.conf ? '' : ' — ⚠️ no está probado: es una causa abierta y puede acabar en absolución o archivo.'}\n\n${strip(c.what)}\n\n${strip(c.note)}\n\nMás en [Corrupción](#corrupcion).`,
         w: 1,
       })
     );
@@ -1794,7 +1806,7 @@ new MutationObserver(() => {
     $('#alertList').innerHTML = avisosVigentes
       .map(
         a =>
-          `<a class="apitem${seen.includes(a.id) ? '' : ' unread'}" href="${a.href || '#bulos'}" data-anchor="${a.anchor}"><span class="apdate">${fdate(a.date)}${seen.includes(a.id) ? '' : ' · <b>Nuevo</b>'}</span><span class="apsaid">${a.said}</span><span class="st ${a.cls || vcls(a.v)}">${a.v}</span><span class="apmore">${a.href ? 'Leer la sección →' : 'Ver la explicación →'}</span></a>`
+          `<a class="apitem${seen.includes(a.id) ? '' : ' unread'}" href="${a.href || '#bulos'}" data-anchor="${a.anchor}"><span class="apdate">${fdate(a.date)}${seen.includes(a.id) ? '' : ' · <b>Nuevo</b>'}</span><span class="apsaid">${a.said}</span><span class="st ${a.cls || vcls(a.v)}">${a.v}</span><span class="apmore">${a.href && a.href !== '#' + a.anchor ? 'Leer la sección →' : 'Ver la explicación →'}</span></a>`
       )
       .join('');
     const close = () => {

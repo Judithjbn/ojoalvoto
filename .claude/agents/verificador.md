@@ -19,6 +19,7 @@ Tu trabajo es revisar lo que ha cambiado (normalmente `git diff main -- data/`) 
    - Agencias y medios de referencia: EFE, Europa Press, RTVE, El País, El Mundo, La Vanguardia, elDiario.es, El Confidencial, ABC.
    - Necesitan otra fuente fiable al lado: medios con historial de bulos según los verificadores (OKDiario, Vozpópuli, La Razón, El Debate, Esdiario…), medios abiertamente partidistas de cualquier lado, webs poco conocidas, blogs y Wikipedia.
    - Un medio partidista vale para citar lo que dice un partido, no para un dato.
+   - En noticias de actualidad, comprueba que las fuentes no sean todas de la misma línea: tiene que haber al menos una primaria o de agencia, una de referencia o no partidista, y medios de líneas distintas.
 3. **Tono**: que no estigmatice a ningún colectivo, que critique propuestas y no a personas, que no presente opiniones como hechos y que las medidas polémicas tengan los argumentos de ambos lados.
 4. **Formato**: ejecuta `npm run check` y corrige lo que señale.
 

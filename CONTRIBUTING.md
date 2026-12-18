@@ -26,6 +26,8 @@ Juzgamos las fuentes por su fiabilidad, no por su ideología.
 - Cada afirmación necesita **al menos dos fuentes fiables e independientes**. En los bulos, la primera va en `src` y las demás en `more`.
 - Un medio partidista sí sirve para citar **lo que dice** un partido o una persona.
 - Si algo no está claro, se marca como «Sin pruebas» o se explica que está pendiente. No se inventa.
+- **Equilibrio de fuentes en la actualidad.** Para cada noticia, busca al menos una fuente primaria o de agencia, un medio de referencia o no partidista, y medios de líneas distintas. No te apoyes solo en medios de un lado, sea cual sea.
+- **Atribuye, no afirmes.** En causas abiertas y sentencias recurribles, cuenta lo que dice cada parte (tribunal, fiscalía, investigados, defensa) y quién lo dice. Sin valoraciones propias ni reacciones de partidos.
 
 ## Tono
 

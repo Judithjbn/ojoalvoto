@@ -30,7 +30,7 @@
 
 <section class="band" id="inicio" data-screen="inicio"><div class="wrap hero">
  <div>
-  <p class="kick">España 2008–2026 · actualizado el 30 de noviembre de 2026</p>
+  <p class="kick">España 2008–2026 · actualizado el 18 de diciembre de 2026</p>
   <h1>Tu sueldo, tu pensión y tu casa <span>se votan</span> en el Congreso</h1>
   <p class="lead">Aquí puedes ver qué votó cada partido en las leyes que más afectan a quien vive de un salario, una pensión o un alquiler, y entender con datos por qué sube la vivienda, qué pasa con la migración o con la okupación. Sin consignas: hechos, fuentes y los argumentos de cada lado.</p>
   <div class="pills"><a class="pill on" href="#cambios">Qué cambia tras el 29N</a><a class="pill" href="#" data-openchat>Pregunta a la web</a><a class="pill" href="#votaciones">Ver las votaciones</a><a class="pill" href="#entender">Entender la vivienda</a><a class="pill" href="#glosario">No entiendo una palabra</a></div>
@@ -133,7 +133,7 @@
     <li><b>Quien más gobierna, más contratos firma</b> y más ocasiones tiene. PP y PSOE han gobernado el Estado, casi todas las comunidades y miles de ayuntamientos.</li>
     <li><b>Los casos tardan 10 años o más.</b> Lo de hoy se juzgará en 2030; lo que se condena hoy pasó hace una década.</li>
     <li><b>Hay casos en casi todos los colores</b> que han tocado poder, también en partidos autonómicos.</li>
-    <li>En nuestra búsqueda <b>no hemos encontrado causas con juicio abierto</b> contra cargos de Vox o de Sumar por corrupción. Han gobernado menos tiempo y en menos sitios; eso no garantiza nada en un sentido ni en otro.</li>
+    <li>En nuestra búsqueda <b>no hemos encontrado causas con juicio abierto</b> contra cargos de Vox o de Sumar por corrupción. Desde diciembre de 2026, la Fiscalía Europea investiga contratos de la delegación de Vox en el Parlamento Europeo (lo tienes en <a href="#caso-vox-buxade">Actualidad</a>). Han gobernado menos tiempo y en menos sitios; eso no garantiza nada en un sentido ni en otro.</li>
    </ul></div>
  </div>
 
@@ -157,6 +157,7 @@
  <h3 style="margin-top:30px">Cinco casos clave, en detalle</h3>
  <p class="small">Sentencias firmes o del Tribunal Supremo: ya no son acusaciones, son hechos probados.</p>
  <div class="cases" id="cases"></div>
+ <p class="small" id="corrActNote" hidden style="margin-top:22px">Con novedades estas semanas, en <a href="#actualidad">Actualidad</a>: <span id="corrActList"></span>.</p>
  <details class="src" style="margin-top:22px"><summary>Causas abiertas, sin confirmar (pueden acabar en nada)</summary>
   <div class="step" style="margin:12px 0;background:#2d2e33;color:var(--cr)"><p style="max-width:none"><b>Cuidado con estas.</b> Ninguna está probada. Algunas acabarán en condena y otras en absolución o archivo, como pasó con el caso Neurona de Podemos. En política se usan mucho para atacar al rival antes de que hable un juez, así que no las cuentes como corrupción demostrada.</p></div>
   <div class="stlegend"><span class="st cond">Condena recurrible</span><span class="st pend">Juzgado, falta sentencia</span><span class="st juicio">Irá a juicio</span><span class="st inv">En investigación</span><span class="st arch">Archivado</span></div>
@@ -171,6 +172,11 @@
  <p class="lead">Aquí ponemos lo que está pasando estos días: cambios que se anuncian, bulos que corren y dudas que nos llegan. Cuando algo deja de ser actualidad, lo quitamos o lo pasamos a su sitio en el resto de la web.</p>
  <p class="small" id="actUpd"></p>
  <div class="acts" id="actList"></div>
+ <div id="actCorr" hidden>
+  <h3 style="margin-top:34px">Corrupción: causas con novedades estas semanas</h3>
+  <p class="small">Lo que ha decidido un tribunal o ha pedido un fiscal, con lo que dice cada parte. Una condena recurrible todavía puede cambiar, y una investigación no es una acusación. Cuando dejen de ser actualidad, pasarán a <a href="#corrupcion">Corrupción</a>.</p>
+  <div class="cases" id="casesAct"></div>
+ </div>
 </div></section>
 
 <section class="band arc" id="cambios" data-screen="actualidad"><div class="wrap">
@@ -196,9 +202,7 @@
  <p class="small" style="margin-top:0">Toca cada una para desplegarla.</p>
  <div id="chgList" class="chglist"></div>
 
- <h3 class="chgh">Bulos que circulan desde el 29N</h3>
- <p class="small" style="margin-top:0">Desde las elecciones circulan vídeos de «redadas» y «deportaciones masivas». Los que han revisado los verificadores son antiguos o de otro sitio. Unos los comparten para celebrarlo y otros para meter miedo; en los dos casos, son falsos.</p>
- <div id="chgBulos" class="cases"></div>
+ <p class="chgnote" style="margin-top:22px">¿Te han llegado vídeos de «redadas» o «deportaciones masivas» desde el 29N? Los hemos revisado en <a href="#bulo-redadas-29n">Bulos</a>.</p>
 
  <h3 class="chgh">Si esto te afecta</h3>
  <div class="keys"><div class="kc alt"><h4>Lo que te recomendamos</h4><ol>
@@ -222,6 +226,10 @@
  <h3 style="margin-top:30px">Bulos que corren por redes (sin firma)</h3>
  <p class="small">Muchos se fabrican contra todos los líderes. Y una buena parte van contra los inmigrantes. Su efecto es enfrentar a los trabajadores de aquí y a los de fuera, que comparten el mismo problema de sueldos y alquileres.</p>
  <div class="cases" id="bulosRed"></div>
+
+ <h3 style="margin-top:30px">Los vídeos de «redadas» tras el 29N, uno a uno</h3>
+ <p class="small">Desde las elecciones circulan vídeos de «redadas» y «deportaciones masivas». Los que han revisado los verificadores son antiguos o de otro sitio. Unos los comparten para celebrarlo y otros para meter miedo; en los dos casos, son falsos.</p>
+ <div id="chgBulos" class="cases"></div>
 
  <h3 style="margin-top:30px">Cómo pillar un bulo en 30 segundos</h3>
  <div class="steps">

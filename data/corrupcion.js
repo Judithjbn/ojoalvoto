@@ -74,15 +74,169 @@ const CASOS = [
     ],
   },
   {
+    id: 'caso-vox-buxade',
+    actualidad: '2027-01-31',
+    p: 'VOX',
+    name: 'Asistentes de Vox en la Eurocámara (Buxadé)',
+    yrs: '2025–',
+    st: 'inv',
+    what: 'La Fiscalía Europea, el organismo de la UE que investiga los delitos contra su presupuesto, investiga contratos de asistentes de la delegación de Vox en el Parlamento Europeo. En su comunicado dice que los hechos «podrían ser eventualmente constitutivos» de fraude contra el presupuesto de la UE, malversación y falsedad documental.',
+    note: '<b>Qué ha pasado.</b> El 16 de diciembre de 2026 la presidenta del Parlamento Europeo, Roberta Metsola, anunció que la Fiscalía Europea pide levantar la inmunidad de Jorge Buxadé, jefe de la delegación de Vox, para poder investigarlo. En la misma tanda pidió la de varios eurodiputados alemanes, en casos separados. La petición la estudia primero la comisión de Asuntos Jurídicos, donde Buxadé puede ser oído, y después la vota el pleno, que aún no tiene fecha. El 17 de diciembre, agentes de la UDEF acudieron a la sede de Vox en Madrid a petición de la Fiscalía Europea. El juez de garantías es Ismael Moreno, de la Audiencia Nacional.<br><b>Lo que cuentan los medios</b>, citando fuentes de la investigación: se pidieron los contratos de dos asesores y una asistente de comunicación, el juez autorizó copiar correos y la causa está bajo secreto. Varios medios explican que se busca saber si se pagó con dinero de la Eurocámara a personas que no hacían trabajo parlamentario; la Fiscalía no ha dado detalles.',
+    src: [
+      'elDiario.es',
+      'https://eldiario.es/politica/volcado-correos-contratos-incautados-horas-udef-sede-vox_1_13745279.html',
+    ],
+    more: [
+      [
+        'Público',
+        'https://www.publico.es/politica/fiscalia-europea-acude-sede-vox-pedir-investigar-buxade.html',
+      ],
+      [
+        'Público (lo que se sabe y lo que no)',
+        'https://www.publico.es/politica/fraude-malversacion-siete-asistentes-locales-sabe-investigacion-europea-buxade.html',
+      ],
+      [
+        'El Salto',
+        'https://www.elsaltodiario.com/vox/fiscalia-europea-udef-acuden-sede-vox-investigando-presuntos-delitos-buxade',
+      ],
+      [
+        'El Nacional',
+        'https://www.elnacional.cat/es/politica/fiscalia-europea-entra-en-sede-vox-por-caso-investigacion-jorge-buxade_1741659_102.html',
+      ],
+      [
+        'Naiz (Europa Press)',
+        'https://www.naiz.eus/es/info/noticia/20261216/la-fiscalia-europea-pide-levantar-la-inmunidad-a-buxade-vox-por-contratos-a-asistentes',
+      ],
+      [
+        'Euronews (AFP)',
+        'https://euronews.com/2026/12/16/eu-prosecutors-seek-to-strip-five-meps-of-immunity-in-fraud-probes',
+      ],
+      [
+        'Infobae (versión de Vox)',
+        'https://www.infobae.com/espana/agencias/2026/12/18/vox-defiende-que-los-asesores-locales-pueden-trabajar-para-eurodiputados-y-ve-desproporcionado-el-requerimiento/',
+      ],
+      [
+        'El Español',
+        'https://www.elespanol.com/espana/politica/20261217/udef-entra-sede-vox-pedir-fiscalia-europea-investigar-buxade-contratos-asistentes/1003744497945_0.html',
+      ],
+    ],
+  },
+  {
+    id: 'caso-salf',
+    actualidad: '2027-01-31',
+    p: 'SALF',
+    lbl: 'Se Acabó La Fiesta',
+    name: 'Financiación de Se Acabó La Fiesta (Alvise Pérez)',
+    yrs: '2025–',
+    st: 'inv',
+    what: 'El Tribunal Supremo investiga si el partido del eurodiputado Luis «Alvise» Pérez se financió de forma irregular en su arranque y en la campaña de las elecciones europeas de 2024. La causa nació de los 100.000 euros que el partido recibió del empresario Álvaro Romillo, conocido como «Cryptospain».',
+    note: '<b>Qué ha pasado.</b> El 18 de diciembre de 2026 se conoció que la Policía Nacional había detenido a tres empresarios por orden del juez del Supremo Julián Sánchez Melgar: Mariano de Schoendorff y José Manuel Ordovás, en Madrid, y Jorge Gracia, en Alicante. Los tres quedaron en libertad a la espera de que el juez decida si los cita a declarar.<br><b>Lo que dice el informe policial</b>, según los medios: unos 180.000 euros que podrían haber sido financiación irregular, con donaciones a través de sociedades y de personas del entorno de los empresarios. La Policía pidió investigar de dónde salió el dinero, cómo se pagaron los gastos y si hubo coordinación con Alvise. El juez ya había pedido los movimientos bancarios, la contabilidad del partido y los justificantes de la campaña, a petición del PSOE, que está personado en la causa. Según Público e Infobae, a Alvise se le investiga por financiación ilegal, apropiación indebida, blanqueo, falsedad documental, estafa y delitos electorales.',
+    src: [
+      'elDiario.es',
+      'https://www.eldiario.es/politica/policia-lanza-operacion-partido-alvise-financiacion-ilegal-tres-detenidos_1_13746154.html',
+    ],
+    more: [
+      [
+        'Público (Europa Press)',
+        'https://www.publico.es/politica/policia-detiene-tres-personas-operacion-partido-alvise-perez-financiacion-ilegal.html',
+      ],
+      [
+        'infoLibre',
+        'https://www.infolibre.es/politica/tres-detenidos-operacion-policial-partido-alvise-perez-presunta-financiacion-ilegal_1_2242968.html',
+      ],
+      [
+        'Euronews',
+        'https://es.euronews.com/2026/12/18/detenidos-3-empresarios-por-la-presunta-financiacion-ilegal-del-partido-de-alvise',
+      ],
+      [
+        'Infobae (EFE)',
+        'https://www.infobae.com/espana/agencias/2026/12/18/tres-empresarios-detenidos-en-relacion-a-la-presunta-financiacion-irregular-de-alvise/',
+      ],
+      [
+        'Infobae',
+        'https://www.infobae.com/espana/2026/12/18/la-policia-nacional-detiene-a-tres-personas-vinculadas-a-la-presunta-financiacion-ilegal-de-se-acabo-la-fiesta/',
+      ],
+      [
+        'Telecinco',
+        'https://www.telecinco.es/noticias/espana/20261218/investigan-partido-alvise-perez-financiacion-ilegal-tres-detenidos_18_021003470.html',
+      ],
+      [
+        'elDiario.es (respuesta de Alvise)',
+        'https://www.eldiario.es/politica/ultima-hora-actualidad-politica-directo_6_13745547_1127341.html',
+      ],
+    ],
+  },
+  {
+    id: 'caso-kitchen',
+    actualidad: '2027-01-31',
     p: 'PP',
     name: 'Operación Kitchen',
     yrs: '2013–2026',
-    st: 'pend',
-    what: 'Presunto espionaje pagado con fondos reservados del Ministerio del Interior al extesorero del PP Luis Bárcenas, para quitarle papeles que comprometían al partido.',
-    note: 'El juicio acabó el 28 de julio de 2026. La Fiscalía pide 15 años para el exministro del Interior Jorge Fernández Díaz. El PP como partido no está acusado.',
+    st: 'cond',
+    what: 'Según la sentencia, entre 2013 y 2015 la cúpula del Ministerio del Interior montó una operación pagada con fondos reservados para obtener información y pruebas en poder del extesorero del PP Luis Bárcenas que «resultaran incriminatorias en el caso Gürtel para el Partido Popular y sus máximos dirigentes», y que no llegaran a ese juicio.',
+    note: '<b>La sentencia.</b> El 15 de diciembre de 2026 la Audiencia Nacional condenó al exministro del Interior Jorge Fernández Díaz y al exsecretario de Estado de Seguridad Francisco Martínez a 12 años y 3 meses de cárcel por revelación de secretos, encubrimiento y malversación. El ex número dos de la Policía Eugenio Pino, el excomisario José Manuel Villarejo y el policía Andrés Gómez Gordo fueron condenados a 11 años y 11 meses, y el exchófer de Bárcenas, Sergio Ríos, a algo más de 9 años. El tribunal los absolvió de organización criminal y absolvió del todo a otros cuatro mandos policiales.<br><b>Rajoy, Cospedal y el PP.</b> Mariano Rajoy y María Dolores de Cospedal declararon como testigos. La sentencia no les atribuye participación en la operación ni responsabilidad al PP. Si se investiga a Cospedal lo tiene que decidir el juez de otra causa, la del caso Tándem.<br><b>Qué viene ahora.</b> No es firme. Fernández Díaz y Martínez han anunciado que recurrirán.',
     src: [
-      'Ara',
-      'https://es.ara.cat/politica/visto-sentencia-juicio-caso-kitchen-le-buscaba-policia-espanola-luis-barcenas_1_5810924.html',
+      'Público (hechos probados)',
+      'https://www.publico.es/politica/tribunales/nueve-hechos-probados-sentencia-kitchen-operacion-orquestada-cupula-interior-pp-cargo-fondos-reservados.html',
+    ],
+    more: [
+      [
+        'Público (Rajoy y Cospedal en la sentencia)',
+        'https://www.publico.es/politica/tribunales/sentencia-kitchen-senala-rajoy-cospedal-acreditar-operacion-proteger-cupula-pp.html',
+      ],
+      [
+        'infoLibre',
+        'https://www.infolibre.es/politica/tribunal-concluye-kitchen-buscaba-proteger-rajoy-no-valora-veracidad-declaracion_1_2242836.html',
+      ],
+      [
+        'elDiario.es',
+        'https://www.eldiario.es/politica/justicia-sentencia-guerra-sucia-pp-sabotear-investigacion-mayor-caso-corrupcion_1_13739034.html',
+      ],
+      [
+        'Ara',
+        'https://es.ara.cat/politica/audiencia-nacional-condena-jorge-fernandez-diaz-doce-anos-prision-caso-kitchen_1_5944008.html',
+      ],
+      [
+        'Diari Més (ACN)',
+        'https://www.diarimes.com/es/actualidad/261215/condenado-12-anos-3-meses-prision-exministro-fernandez-diaz-operacion-kitchen_247178.html',
+      ],
+      [
+        'Telecinco',
+        'https://www.telecinco.es/noticias/espana/20261215/sentencia-caso-kitchen-por-que-fernandez-diaz-ha-sido-condenado_18_020977258.html',
+      ],
+    ],
+  },
+  {
+    id: 'caso-trama-eolica',
+    actualidad: '2027-01-31',
+    p: 'PP',
+    lbl: 'Junta de Castilla y León (PP)',
+    name: 'Trama eólica de Castilla y León',
+    yrs: 'juicio 2025–2026',
+    st: 'cond',
+    what: 'Según la sentencia, un alto cargo de la Junta de Castilla y León usó de forma arbitraria su poder sobre los permisos de parques eólicos: frenaba expedientes para presionar a las empresas y cobrar de ellas.',
+    note: '<b>La sentencia.</b> El 2 de diciembre de 2026 la Audiencia de Valladolid condenó a seis de los once acusados y absolvió a los otros cinco. La pena más alta es para Rafael Delgado, exviceconsejero de Economía en un gobierno del PP: 15 años de cárcel por extorsión, cohecho, prevaricación y dos delitos contra Hacienda, y unos 172 millones en multas, según el Poder Judicial. La Fiscalía pedía 42 años. Los otros cinco condenados, entre ellos su abogado, un ex alto cargo y varios empresarios, tienen penas de entre 1 año y 4 meses y 5 años. Delgado debe pagar 11,2 millones a una empresa eólica, y si no lo hace, paga la Junta.<br><b>Qué viene ahora.</b> No es firme: se puede recurrir ante el Tribunal Superior de Justicia de Castilla y León.',
+    src: [
+      'Poder Judicial',
+      'https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Valladolid-condena-a-seis-acusados-y-absuelve-a-otros-cinco-en-el-caso-de-la-Trama-Eolica',
+    ],
+    more: [
+      [
+        'Público',
+        'https://www.publico.es/politica/tribunales/justicia-condena-15-anos-exviceconsejero-castilla-leon-implicado-trama-eolica.html',
+      ],
+      [
+        'elDiario.es',
+        'https://www.eldiario.es/castilla-y-leon/tribunales/justicia-condena-seis-acusados-trama-eolica-31-anos-prision-multas-428-millones-euros_1_13710980.html',
+      ],
+      [
+        'El Periódico de la Energía',
+        'https://elperiodicodelaenergia.com/condenado-a-15-anos-de-carcel-el-exviceconsejero-rafael-delgado-por-la-trama-eolica-de-castilla-y-leon/',
+      ],
+      [
+        'Diario de Valladolid',
+        'https://www.diariodevalladolid.es/valladolid/261202/288797/sentencia-trama-eolica-condenan-a-15-anos-de-carcel-al-ex-viceconsejero-de-economia-de-castilla-y-leon.html',
+      ],
     ],
   },
   {
@@ -316,6 +470,14 @@ const HLAB = {
   ERC: 'ERC',
   BILDU: 'EH Bildu',
   BNG: 'BNG',
+  SALF: 'Se Acabó La Fiesta',
 };
 
-const HCOL = { CiU: '#21c3c9', GIL: '#8a6d3b', UM: '#c27c2c', Varios: '#a9a6a0', POD: '#8b4aa0' };
+const HCOL = {
+  CiU: '#21c3c9',
+  GIL: '#8a6d3b',
+  UM: '#c27c2c',
+  Varios: '#a9a6a0',
+  POD: '#8b4aa0',
+  SALF: '#6d6875',
+};

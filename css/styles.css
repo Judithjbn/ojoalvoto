@@ -719,7 +719,9 @@ th {
   font-weight: 700;
   border-radius: 999px;
   padding: 4px 10px;
-  white-space: nowrap;
+  white-space: normal;
+  max-width: 100%;
+  line-height: 1.35;
   color: #141414;
   display: inline-block;
 }
@@ -3350,4 +3352,20 @@ html[data-theme='dark'] .vfoot {
 }
 html[data-theme='dark'] .vsteps li:not(:last-child)::after {
   background: rgba(241, 238, 233, 0.18);
+}
+
+/* Cabecera en móviles estrechos: que quepa el nombre de la pantalla */
+@media (max-width: 420px) {
+  header.top .wrap {
+    gap: 6px;
+  }
+  header.top .alertbtn,
+  header.top .themebtn {
+    margin-left: 0;
+  }
+}
+@media (max-width: 359px) {
+  header.top .logo span {
+    display: none;
+  }
 }
